@@ -8,7 +8,7 @@ Presentation Slides: https://github.com/cyao48/ECE_4180_Final_Project/blob/main/
 
 ![Picture](https://github.com/cyao48/ECE_4180_Final_Project/blob/main/bobert.jpg)
 
-Please click to view the videos of Bobert working below:
+Please **click** to view the videos of Bobert working below:
 
 Teleoperated:
 
